@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Snazší výkup – výkup bytů, domů a pozemků v Brně a okolí</title>
-<meta name="description" content="Chcete prodat byt, dům nebo pozemek v Brně a okolí? Pošlete poptávku, ozveme se, přijedeme na prohlídku a dostanete nabídku. Nezávazně.">
-<meta property="og:title" content="Snazší výkup – Brno a okolí">
-<meta property="og:description" content="Výkup bytů, domů a pozemků v Brně a okolí. Poptávka přes formulář, prohlídka a nabídka.">
+<title>Prodej v pohodě – prodej bytu nebo domu v Brně a okolí</title>
+<meta name="description" content="Prodej bytu nebo domu v Brně nemusí být stresující. Nezávazný odhad ceny a pomoc s celým prodejem. Stačí vyplnit krátký formulář.">
+<meta property="og:title" content="Prodej v pohodě – Brno a okolí">
+<meta property="og:description" content="Odhad a prodej bytu nebo domu v Brně a okolí. Krok za krokem a v klidu.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
-<meta name="theme-color" content="#0F766E">
-<link rel="stylesheet" href="fonts/zilla.css">
-<link rel="icon" href="img/logo-bubliny.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0E8A8C">
+<link rel="stylesheet" href="fonts/poppins.css">
+<link rel="icon" href="img/logo-slunce.svg" type="image/svg+xml">
 <style>
 /* Varianta A: vizuální jazyk Edujoy landingu (Zilla Slab, bubliny, pilulky se šipkou v kruhu, sparkle),
-   paleta přesunutá z korálově červené na petrolejovou, aby nekolidovala s M&M ani s Výhodným výkupem. */
+   paleta přesunutá z korálově červené na petrolejovou, aby nekolidovala s M&M. */
 :root{
-  --teal:#0f766e; --teal-d:#0b5d57; --teal-l:#dcefed;
-  --blue:#6b7eff; --blue-d:#5466ea; --blue-l:#eceeff;
-  --yellow:#ffdb00; --yellow-d:#e0c000;
-  --ink:#2b2b2b; --muted:#5c5c66; --paper:#f1f1f1; --white:#fff; --line:#e1e1e6;
+  --teal:#0E8A8C; --teal-d:#0B6E70; --teal-l:#D8F3EC;
+  --blue:#0B3A40; --blue-d:#082C31; --blue-l:#E3F1EF;
+  --yellow:#FFC93C; --yellow-d:#F0B71F;
+  --ink:#2b2b2b; --muted:#5c5c66; --paper:#F4F8F7; --white:#fff; --line:#e1e1e6;
   --err:#a3261c;
   --r:24px; --shadow:0 10px 30px rgba(40,40,80,.08);
-  --font:"Zilla Slab",Georgia,"Times New Roman",serif;
+  --font:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
@@ -270,7 +270,7 @@ dialog h2{color:var(--teal)}
   .cta-band{flex-direction:column;align-items:flex-start;padding:28px 24px}
   .footer__in{grid-template-columns:1fr}
   .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;justify-content:center;background:var(--teal);color:#fff;
-    font:700 19px/1 var(--font);text-decoration:none;padding:16px;border-radius:999px;box-shadow:0 8px 24px rgba(15,118,110,.4);transition:transform .2s,opacity .2s}
+    font:700 19px/1 var(--font);text-decoration:none;padding:16px;border-radius:999px;box-shadow:0 8px 24px rgba(14,138,140,.4);transition:transform .2s,opacity .2s}
   .sticky.off{transform:translateY(140%);opacity:0;pointer-events:none}
 }
 @media print{
@@ -285,20 +285,20 @@ dialog h2{color:var(--teal)}
 
 <header class="header">
   <div class="wrap header__in">
-    <a class="logo" href="#top" aria-label="Snazší výkup, úvod"><img src="img/logo-bubliny.svg" alt="" width="46" height="37"><span>Snazší <b>výkup</b></span></a>
+    <a class="logo" href="#top" aria-label="Prodej v pohodě, úvod"><img src="img/logo-slunce.svg" alt="" width="46" height="37"><span>prodej <b>v pohodě</b></span></a>
     <nav class="nav" aria-label="Hlavní navigace">
-      <a href="#kupujeme">Co kupujeme</a>
+      <a href="#kupujeme">S čím pomůžeme</a>
       <a href="#postup">Postup</a>
-      <a href="#lide">Kde vykupujeme</a>
+      <a href="#lide">Byty a domy</a>
       <a href="#cena">Cena</a>
       <a href="#otazky">Otázky</a>
     </nav>
     <a class="btn btn--header" href="#poptavka">Poslat poptávku <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 10h13M11 5l5 5-5 5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="mnav"><span class="vh">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2"/></svg></button>
     <nav class="mnav" id="mnav" aria-label="Menu">
-      <a href="#kupujeme">Co kupujeme</a>
+      <a href="#kupujeme">S čím pomůžeme</a>
       <a href="#postup">Postup</a>
-      <a href="#lide">Kde vykupujeme</a>
+      <a href="#lide">Byty a domy</a>
       <a href="#cena">Cena</a>
       <a href="#otazky">Otázky</a>
       <a href="#poptavka">Poslat poptávku</a>
@@ -311,20 +311,20 @@ dialog h2{color:var(--teal)}
   <div class="wrap hero__in">
     <div class="hero__col hero__col--l">
     <div class="hero__text">
-      <p class="eyebrow">Výkup nemovitostí · Brno a okolí</p>
-      <h1>Prodej bytu, domu nebo pozemku může být <em>snazší</em></h1>
-      <p class="lead">Pošlete nám krátkou poptávku přes formulář. Ozveme se, přijedeme se na nemovitost podívat a řekneme vám, kolik za ni nabízíme.</p>
+      <p class="eyebrow">Reality · Brno a okolí</p>
+      <h1>Prodej bytu nebo domu <em>bez stresu</em></h1>
+      <p class="lead">Postaráme se o odhad, přípravu i jednání se zájemci, ať máte klid. Stačí vyplnit krátký formulář.</p>
       <ul class="checks">
-        <li>Nabídka až do 90 % tržní hodnoty, podle stavu a lokality</li>
-        <li class="c-yellow">Peníze můžete mít do 24 hodin od podpisu</li>
-        <li class="c-blue">Bez provize, převod i právní servis hradíme my</li>
+        <li>Nezávazný odhad ceny bytu nebo domu</li>
+        <li class="c-yellow">Pomoc s celým prodejem, krok za krokem</li>
+        <li class="c-blue">Kontakt jen přes formulář, bez zbytečného shonu</li>
       </ul>
     </div>
 
     <div class="hero__visual">
       <figure class="bubble-photo bp-main">
-        <img src="img/a-mlada-klice.webp" alt="Mladá žena s klíči od bytu ve vchodu brněnského domu" width="1152" height="864">
-        <div class="speech">Byty, domy i pozemky<small>v Brně a v obcích kolem</small></div>
+        <img src="img/a-mlada-klice.webp" alt="Mladá žena s klíči od bytu ve vchodu domu" width="1152" height="864">
+        <div class="speech">Byty i domy<small>v Brně a v obcích kolem</small></div>
       </figure>
     </div>
     </div>
@@ -332,7 +332,7 @@ dialog h2{color:var(--teal)}
     <div class="hero__col hero__col--r">
     <div class="card-f" id="poptavka">
       <div id="formwrap">
-        <h2>Poptávka výkupu</h2>
+        <h2>Nezávazná poptávka</h2>
         <p class="hint">Zabere vám to minutu. Odesláním se k ničemu nezavazujete.</p>
         <form id="lead" novalidate>
           <div class="g" id="g-typ">
@@ -374,7 +374,7 @@ dialog h2{color:var(--teal)}
       <div class="thx" id="thx" hidden tabindex="-1">
         <div class="ok" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#2b2b2b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <h2>Poptávka dorazila</h2>
-        <p>Děkujeme. Ozveme se vám v pracovní dny (Po–Pá 8–18) a domluvíme prohlídku.</p>
+        <p>Děkujeme. Ozveme se vám v pracovní dny (Po–Pá 8–18) a domluvíme se na dalším postupu.</p>
         <div class="sum" id="sum"></div>
         <button type="button" class="linkbtn" id="edit">Opravit údaje</button>
       </div>
@@ -382,7 +382,7 @@ dialog h2{color:var(--teal)}
     </div>
 
     <figure class="bubble-photo hero__side">
-      <img src="img/a-ulice-lide.webp" alt="Chodci na ulici v centru Brna s projíždějící tramvají" width="1280" height="720">
+      <img src="img/rodina-zahrada.webp" alt="Rodina se dvěma dětmi se směje na zahradě u domu" width="1280" height="720">
       <figcaption class="side-cap">Brno a okolí</figcaption>
     </figure>
 
@@ -393,22 +393,22 @@ dialog h2{color:var(--teal)}
 
 <section class="section section--white" id="kupujeme">
   <div class="wrap">
-    <h2 class="h2">Co od vás <em>koupíme</em></h2>
-    <p class="section__lead">Stav nerozhoduje. Kupujeme byty po rekonstrukci i takové, kde se roky nic nedělalo, domy s velkou zahradou i zarostlé parcely.</p>
+    <h2 class="h2">S čím vám <em>pomůžeme</em></h2>
+    <p class="section__lead">Ať prodáváte byt, nebo dům, provedeme vás prodejem v klidu – od prvního odhadu ceny až po předání klíčů.</p>
     <div class="bubbles">
       <article class="bub bub--teal">
         <h3>Byty</h3>
-        <p>Panelové i cihlové, v osobním vlastnictví. U družstevních bytů se domluvíme podle stanov družstva.</p>
-        <p>Nevadí nám ani byt, ve kterém bydlí nájemník.</p>
+        <p>Panelové i cihlové, v osobním vlastnictví i družstevní. Připravíme odhad ceny a pomůžeme s prodejem.</p>
+        <p>Poradíme i s bytem, ve kterém bydlí nájemník.</p>
       </article>
       <article class="bub bub--blue">
         <h3>Domy</h3>
-        <p>Rodinné domy, dvojdomky a chalupy. V Brně i v okolních obcích na Brněnsku.</p>
+        <p>Rodinné domy, dvojdomky a chalupy. V Brně i v okolních obcích na Brněnsku. Postaráme se o přípravu i jednání se zájemci.</p>
       </article>
       <article class="bub bub--yellow">
-        <h3>Pozemky</h3>
-        <p>Stavební parcely, zahrady, sady i louky. Koupíme také spoluvlastnický podíl na pozemku.</p>
-        <p>Stačí číslo parcely a katastr, ostatní si zjistíme.</p>
+        <h3>Odhad ceny</h3>
+        <p>Chcete vědět, za kolik se dá prodat váš byt nebo dům? Připravíme nezávazný odhad.</p>
+        <p>Odhad se hodí i pro pozemek u domu nebo zahradu.</p>
       </article>
     </div>
     <div class="also"><p>Máte garáž, nebytový prostor nebo podíl po dědictví? Vyberte ve formuláři „Jiné“ a probereme to spolu.</p></div>
@@ -417,31 +417,31 @@ dialog h2{color:var(--teal)}
 
 <section class="section" id="postup">
   <div class="wrap">
-    <h2 class="h2">Pět kroků k <em>penězům</em></h2>
-    <p class="section__lead">Od poptávky po peníze na účtu. Uvedené časy jsou orientační.</p>
+    <h2 class="h2">Prodej krok <em>za krokem</em></h2>
+    <p class="section__lead">Od formuláře po předání klíčů – v klidu a bez zbytečného stresu.</p>
     <ol class="steps">
-      <li><span class="steps__n">1</span><span class="t">Po odeslání poptávky</span><h3>Ozveme se</h3><p>Projdeme s vámi základní údaje o nemovitosti a domluvíme termín prohlídky.</p></li>
-      <li><span class="steps__n">2</span><span class="t">Do 1–3 dnů</span><h3>Prohlídka u vás</h3><p>Přijedeme, nemovitost si projdeme a ověříme údaje v katastru.</p></li>
-      <li><span class="steps__n">3</span><span class="t">Po prohlídce</span><h3>Nabídka</h3><p>Dostanete cenu i vysvětlení, z čeho vychází. Rozhodnutí je na vás.</p></li>
-      <li><span class="steps__n">4</span><span class="t">Když nabídku přijmete</span><h3>Smlouva</h3><p>Návrh smlouvy dostanete předem. Podpisy ověříme úředně.</p></li>
-      <li><span class="steps__n">5</span><span class="t">Do 24 hodin od podpisu</span><h3>Peníze</h3><p>Dohodnutou částku pošleme na váš účet.</p></li>
+      <li><span class="steps__n">1</span><span class="t">Formulář</span><h3>Ozveme se</h3><p>Projdeme s vámi základní údaje o nemovitosti a domluvíme se na dalším postupu.</p></li>
+      <li><span class="steps__n">2</span><span class="t">Odhad</span><h3>Prohlídka a odhad</h3><p>Podíváme se na nemovitost a připravíme nezávazný odhad ceny.</p></li>
+      <li><span class="steps__n">3</span><span class="t">Příprava</span><h3>Příprava prodeje</h3><p>Pomůžeme nemovitost připravit a představit zájemcům. Rozhodnutí je na vás.</p></li>
+      <li><span class="steps__n">4</span><span class="t">Prodej</span><h3>Zájemci a smlouva</h3><p>Povedeme jednání se zájemci a dohlédneme na smlouvy.</p></li>
+      <li><span class="steps__n">5</span><span class="t">Na konci</span><h3>Předání klíčů</h3><p>Doprovodíme vás k převodu v katastru a předání nemovitosti.</p></li>
     </ol>
-    <p class="note">Nového vlastníka zapisuje katastr nemovitostí a má na to zákonnou lhůtu nejméně 20 dní. Proto může část kupní ceny zůstat v úschově do zápisu. Jak to bude ve vašem případě, se dozvíte předem.</p>
+    <p class="note">Pokud potřebujete prodat rychle, může být jednou z možností i rychlý prodej. Probereme s vámi, co se ve vaší situaci vyplatí víc.</p>
   </div>
 </section>
 
 <section class="section section--white lide" id="lide">
   <div class="wrap">
-    <h2 class="h2">Kde <em>vykupujeme</em></h2>
-    <p class="section__lead">V celém Brně a v obcích kolem. Od bytů v centru přes rodinné domy na okraji města až po pozemky na Brněnsku.</p>
+    <h2 class="h2">Byty i domy <em>v Brně a okolí</em></h2>
+    <p class="section__lead">Pomáháme s prodejem v celém Brně a v obcích kolem – od bytů ve městě po rodinné domy na okraji a v okolních obcích.</p>
     <div class="lide__grid">
       <figure>
-        <img src="img/brno-ulice.webp" alt="Bytové domy s balkony v brněnské ulici" width="1152" height="864" loading="lazy">
-        <figcaption><b>Byty</b>V osobním i družstevním vlastnictví, i s nájemníkem.</figcaption>
+        <img src="img/obyvak.webp" alt="Světlý obývací pokoj s pohovkou a velkými okny" width="1152" height="864" loading="lazy">
+        <figcaption><b>Byty</b>V osobním i družstevním vlastnictví, od odhadu po předání.</figcaption>
       </figure>
       <figure>
-        <img src="img/brno-ctvrt.webp" alt="Čtvrť rodinných domů a panelových domů na okraji Brna" width="1280" height="720" loading="lazy">
-        <figcaption><b>Domy a pozemky</b>Na okraji Brna i v okolních obcích, od Kuřimi po Šlapanice.</figcaption>
+        <img src="img/stehovani.webp" alt="Stěhovací krabice s klíči a hrnkem v novém bytě" width="1280" height="720" loading="lazy">
+        <figcaption><b>Domy</b>Rodinné domy na okraji Brna i v okolních obcích, od Kuřimi po Šlapanice.</figcaption>
       </figure>
     </div>
   </div>
@@ -450,15 +450,15 @@ dialog h2{color:var(--teal)}
 <section class="section" id="cena">
   <div class="wrap price">
     <div class="price__side">
-      <h2 class="h2">Jak vzniká <em>naše nabídka</em></h2>
+      <h2 class="h2">Jak vzniká <em>odhad ceny</em></h2>
     </div>
     <div>
-      <p>Základem jsou ceny, za které se v dané lokalitě opravdu prodaly podobné byty, domy nebo pozemky. Od nich odečteme náklady, které nás čekají: opravy, vyklizení nebo vyrovnání dluhů vázaných na nemovitost.</p>
-      <p>Výkup proto vychází níž než prodej přes inzerát. Za ten rozdíl vám odpadne hledání kupce, opakované prohlídky a riziko, že obchod na poslední chvíli padne.</p>
-      <p>Když máte čas a nemovitost je v pořádku, může být běžný prodej výhodnější. Řekneme vám to hned při prvním kontaktu.</p>
+      <p>Základem jsou ceny, za které se v dané lokalitě opravdu prodaly podobné byty a domy. Zohledníme také stav, dispozici a umístění nemovitosti.</p>
+      <p>Odhad vám dá představu, s jakou cenou má smysl prodej začít. Pak spolu projdeme, jak prodej pojmout, aby pro vás byl co nejpohodlnější.</p>
+      <p>Odhad je nezávazný a rozhodnutí, jestli a jak prodávat, zůstává vždy na vás.</p>
       <div class="ups">
-        <div><h3><i aria-hidden="true">+</i>Nabídku zvyšuje</h3><ul><li>dobrá adresa a doprava</li><li>vlastnictví bez zástav</li><li>nemovitost bez nájemníků</li><li>nedávná rekonstrukce</li></ul></div>
-        <div class="minus"><h3><i aria-hidden="true">−</i>Nabídku snižuje</h3><ul><li>exekuce, zástavy, břemena</li><li>neshodnutí spoluvlastníci</li><li>špatný technický stav</li><li>nutné vyklizení</li></ul></div>
+        <div><h3><i aria-hidden="true">+</i>Cenu zvyšuje</h3><ul><li>dobrá adresa a doprava</li><li>vlastnictví bez zástav</li><li>nemovitost bez nájemníků</li><li>nedávná rekonstrukce</li></ul></div>
+        <div class="minus"><h3><i aria-hidden="true">−</i>Cenu snižuje</h3><ul><li>exekuce, zástavy, břemena</li><li>neshodnutí spoluvlastníci</li><li>špatný technický stav</li><li>nutné vyklizení</li></ul></div>
       </div>
     </div>
   </div>
@@ -469,11 +469,11 @@ dialog h2{color:var(--teal)}
     <h2 class="h2">Časté <em>otázky</em></h2>
     <div class="qa">
       <div><h3>Musím po prohlídce nabídku přijmout?</h3><p>Nemusíte. Nic vás nezavazuje, dokud nepodepíšete smlouvu. Když nabídku odmítnete, nebudeme vás dál kontaktovat.</p></div>
-      <div><h3>Na nemovitosti je hypotéka. Vadí to?</h3><p>Nevadí. Zůstatek úvěru vyplatíme bance z kupní ceny, zbytek dostanete vy.</p></div>
-      <div><h3>Blíží se dražba. Má ještě smysl se ozvat?</h3><p>Má, a čím dřív, tím lépe. Pro majitele bývá výkup výhodnější než prodej v dražbě.</p></div>
+      <div><h3>Na nemovitosti je úvěr. Vadí to?</h3><p>Nevadí. S vyrovnáním úvěru z kupní ceny vám pomůžeme a postup předem vysvětlíme.</p></div>
+      <div><h3>Blíží se dražba. Má ještě smysl se ozvat?</h3><p>Má, a čím dřív, tím lépe. Společně projdeme, jaké možnosti ještě máte.</p></div>
       <div><h3>Potřebuju v bytě ještě nějakou dobu bydlet.</h3><p>Datum předání se píše do smlouvy. Nemusí to být den podpisu, domluvíme se podle vašich možností.</p></div>
-      <div><h3>Jsme spoluvlastníci a neshodneme se.</h3><p>Celou nemovitost mohou prodat jen všichni vlastníci společně. Pokud to nejde, lze vykoupit jen váš podíl.</p></div>
-      <div><h3>Kdo za službou stojí?</h3><p>Provozovatelem je M&amp;M reality holding a. s., IČO 27487768. Kdo bude kupujícím, uvidíte přímo ve smlouvě.</p></div>
+      <div><h3>Jsme spoluvlastníci a neshodneme se.</h3><p>Celou nemovitost mohou prodat jen všichni vlastníci společně. Pokud to nejde, probereme s vámi, jaké možnosti máte.</p></div>
+      <div><h3>Kdo za službou stojí?</h3><p>Provozovatelem je M&amp;M reality holding a. s., IČO 27487768.</p></div>
     </div>
   </div>
 </section>
@@ -483,7 +483,7 @@ dialog h2{color:var(--teal)}
     <div class="cta-band">
       <img class="spark" src="img/sparkle.svg" alt="" style="filter:brightness(0) invert(1)">
       <div>
-        <h2>Chcete vědět, kolik za vaši nemovitost nabízíme?</h2>
+        <h2>Chcete vědět, kolik stojí váš byt či dům?</h2>
         <p>Pošlete poptávku přes formulář. Je to nezávazné a nic za to neplatíte.</p>
       </div>
       <a class="btn btn--white" href="#poptavka">Poslat poptávku <span class="arrow-circle" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 16V4M5 9l5-5 5 5" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
@@ -496,15 +496,15 @@ dialog h2{color:var(--teal)}
   <div class="wrap">
     <div class="footer__in">
       <div>
-        <a class="logo" href="#top"><img src="img/logo-bubliny.svg" alt="" width="40" height="32"><span>Snazší <b>výkup</b></span></a>
-        <p>Výkup bytů, domů a pozemků v Brně a okolí. Kontaktovat nás můžete přes formulář na této stránce.</p>
+        <a class="logo" href="#top"><img src="img/logo-slunce.svg" alt="" width="40" height="32"><span>prodej <b>v pohodě</b></span></a>
+        <p>Prodej bytů a domů v Brně a okolí. Kontaktovat nás můžete přes formulář na této stránce.</p>
       </div>
       <div>
         <h4>Na stránce</h4>
         <ul>
-          <li><a href="#kupujeme">Co kupujeme</a></li>
+          <li><a href="#kupujeme">S čím pomůžeme</a></li>
           <li><a href="#postup">Postup</a></li>
-          <li><a href="#lide">Kde vykupujeme</a></li>
+          <li><a href="#lide">Byty a domy</a></li>
           <li><a href="#cena">Cena</a></li>
           <li><a href="#otazky">Otázky</a></li>
         </ul>
@@ -512,10 +512,10 @@ dialog h2{color:var(--teal)}
       <div>
         <h4>Provozovatel</h4>
         <p>M&amp;M reality holding a. s.<br>IČO 27487768<br>Krakovská 583/9, Nové Město, 110 00 Praha 1<br>Spisová značka B 14537 vedená u Městského soudu v Praze</p>
-        <p><a href="mailto:info@snazivyvykup.cz">info@snazivyvykup.cz</a></p>
+        <p><a href="mailto:info@prodejvpohode.cz">info@prodejvpohode.cz</a></p>
       </div>
     </div>
-    <div class="bottom">© 2026 Snazší výkup · <a href="#podminky" data-d="d-op">Obchodní podmínky</a> · <a href="#gdpr" data-d="d-gdpr">Ochrana osobních údajů</a> · Bez cookies a měření návštěvnosti.</div>
+    <div class="bottom">© 2026 Prodej v pohodě · <a href="#podminky" data-d="d-op">Obchodní podmínky</a> · <a href="#gdpr" data-d="d-gdpr">Ochrana osobních údajů</a> · Bez cookies a měření návštěvnosti.</div>
   </div>
 </footer>
 
